@@ -1,0 +1,16 @@
+[package]
+name = "diag-log"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+repository = "https://github.com/Clovis500c/diag-log"
+description = "A local diagnostics log for desktop apps: size-limited rotating files, secrets redacted before they reach the disk, panics kept."
+keywords = ["log", "diagnostics", "redact", "rotation", "panic"]
+categories = ["development-tools::debugging"]
+
+[dependencies]
+regex = "1.13.2"
+
+[dev-dependencies]
+tempfile = "3.27.0"
